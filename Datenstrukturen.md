@@ -13,6 +13,7 @@ Handynummer {LONG}| Handynummer: 0123456789 |
 | **Suchabfrage:** |  |
 Hotelname {STRING} | Hotelname: Ibishotel |
 Adresse {STRING} | Adresse: Bespielstraße 123, 56789 Köln |
+Zimmerausstattung {STRING} | Schreibtisch, Couch, Esstisch |
 Sterne {INT} | Sterne: 4 |
 Plätze {INT} | Plätze: 108 |
 Sweets {INT} | Sweets: 8 |
