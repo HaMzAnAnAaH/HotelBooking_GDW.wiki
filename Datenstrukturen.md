@@ -42,9 +42,7 @@ Bewertung {STRING} | Bewertung: War zufrieden |
 "Zimmerausstattung": "Schreibtisch, Couch, Esstisch | Schreibtisch, Couch, Esstisch |
 "sterne": "4", |   "sterne": "4", |
 "plätze": "108", | Plätze: 108 |
-"sweets": "8", |   "sweets": "8",
-|
+"sweets": "8", |   "sweets": "8",|
 “preis”: “45-400”, | “preis”: “45-400”, |
-“bewertung”: “War zufrieden” |   “bewertung”: “War zufrieden”
- |
+“bewertung”: “War zufrieden” |   “bewertung”: “War zufrieden”|
 | } |  |
