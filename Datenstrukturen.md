@@ -19,3 +19,28 @@ Plätze {INT} | Plätze: 108 |
 Sweets {INT} | Sweets: 8 |
 Preis {DOUBLE} | Preis: 45 - 400 |
 Bewertung {STRING} | Bewertung: War zufrieden |
+
+### Interne Datenstrukturen (Verarbeitet die Daten) (JASON-Format)
+
+|  |  | 
+| --- | --- | 
+| **Benutzer:** |  |
+| { |  |
+"vorname": “Max", |  "vorname": "Max", |
+"nachname": "Mustermann", |   "nachname": "Mustermann", |
+"geburtsdatum": "01.01.1990", |  "geburtsdatum": "01.01.1990",|
+"email": "bespiel@egal.de", |  "email": "beispiel@egal.de", |
+“handynummer”: “017812345678” | "handynummer": "017812345678" |
+| } |  |
+
+|  |  | 
+| --- | --- | 
+| **Suchabfrage:** |  |
+Hotelname {STRING} | Hotelname: Ibishotel |
+Adresse {STRING} | Adresse: Bespielstraße 123, 56789 Köln |
+Zimmerausstattung {STRING} | Schreibtisch, Couch, Esstisch |
+Sterne {INT} | Sterne: 4 |
+Plätze {INT} | Plätze: 108 |
+Sweets {INT} | Sweets: 8 |
+Preis {DOUBLE} | Preis: 45 - 400 |
+Bewertung {STRING} | Bewertung: War zufrieden |
