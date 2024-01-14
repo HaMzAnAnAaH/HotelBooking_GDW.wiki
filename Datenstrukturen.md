@@ -36,11 +36,15 @@ Bewertung {STRING} | Bewertung: War zufrieden |
 |  |  | 
 | --- | --- | 
 | **Suchabfrage:** |  |
-Hotelname {STRING} | Hotelname: Ibishotel |
-Adresse {STRING} | Adresse: Bespielstraße 123, 56789 Köln |
-Zimmerausstattung {STRING} | Schreibtisch, Couch, Esstisch |
-Sterne {INT} | Sterne: 4 |
-Plätze {INT} | Plätze: 108 |
-Sweets {INT} | Sweets: 8 |
-Preis {DOUBLE} | Preis: 45 - 400 |
-Bewertung {STRING} | Bewertung: War zufrieden |
+| { |  |
+"hotelname": “Ibishotel", |   "hotelname": “Ibishotel", |
+"adresse": "Beispielstrasse 1, 56789 Köln", |   "adresse": "Beispielstrasse 1, 56789 Köln", |
+"Zimmerausstattung": "Schreibtisch, Couch, Esstisch | Schreibtisch, Couch, Esstisch |
+"sterne": "4", |   "sterne": "4", |
+"plätze": "108", | Plätze: 108 |
+"sweets": "8", |   "sweets": "8",
+|
+“preis”: “45-400”, | “preis”: “45-400”, |
+“bewertung”: “War zufrieden” |   “bewertung”: “War zufrieden”
+ |
+| } |  |
