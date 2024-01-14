@@ -8,6 +8,8 @@ Geb. Datum {DATE} |Geburtsdatum: 05.01.1990|
 E-Mail {STRING} |Email: [hallo1@test.de](mailto:hallo1@test.de)|
 Handynummer {LONG}| Handynummer: 0123456789 |
 
+|  |  | 
+| --- | --- | 
 | **Suchabfrage:** |  |
 Hotelname {STRING} | Hotelname: Ibishotel |
 Adresse {STRING} | Adresse: Bespielstraße 123, 56789 Köln |
