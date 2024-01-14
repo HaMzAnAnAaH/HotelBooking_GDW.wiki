@@ -1,5 +1,5 @@
 ### Externe Datenstrukturen
-| Aufgaben | Projektaufgaben | Anteil Georg | Anteil Nicole | Anteil Mark |
+| Aufgaben | Projektaufgaben |
 | --- | --- | --- | --- | --- |
 | 1 | Frontend | 10 | 90 | 0 |
 | 2 | Backend | 100 | 0 | 0 |
